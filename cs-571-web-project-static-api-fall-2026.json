@@ -9,7 +9,7 @@
       "Bar"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/the-old-fashioned.jpg",
     "menu": "https://theoldfashioned.com/food",
     "schedule": [
       "Sunday: Closed",
@@ -38,7 +38,7 @@
       "Steakhouse"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/naples-15.jpg",
     "menu": "http://naples15.com/menu/",
     "schedule": [
       "Sunday: Closed",
@@ -68,7 +68,7 @@
       "Gastropub"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/graze-pub.jpg",
     "menu": "",
     "schedule": [
       "Sunday: 10:00 AM - 2:00 PM",
@@ -157,7 +157,7 @@
       "Steakhouse"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/tornado_steak_house.jpg",
     "menu": "",
     "schedule": [
       "Sunday: 5:00 PM - 10:00 PM",
@@ -188,7 +188,7 @@
       "Sushi"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/red.jpg",
     "menu": "http://red-madison.com/menus/",
     "schedule": [
       "Sunday: 4:30 PM - 9:00 PM",

@@ -216,7 +216,7 @@
       "American"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/bassett_street.jpg",
     "menu": "https://brunchclubmadison.com/menus/",
     "schedule": [],
     "popular_items": [
@@ -237,7 +237,7 @@
       "Contemporary"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/bonfyre-american-grille.jpg",
     "menu": "",
     "schedule": [
       "Sunday: Closed",
@@ -268,7 +268,7 @@
       "Pub"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/great-dane-pub.jpg",
     "menu": "https://www.greatdanepub.com/menu/",
     "schedule": [
       "Sunday: 10:00 AM - 11:00 PM",
@@ -296,7 +296,7 @@
       "American"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/harvey-house.jpg",
     "menu": "https://www.theharveyhouse.com/menu",
     "schedule": [
       "Sunday: 4:30 PM - 8:30 PM",
@@ -324,7 +324,7 @@
       "American"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/butterbird.jpg",
     "menu": "https://www.butterbird.com/menu",
     "schedule": ["Sunday 11:00 AM - 8:00 PM", "Monday 11:00 AM - 9:00 PM", " Tuesday 11:00 AM - 9:00 PM", "Wednesday 11:00 AM - 9:00 PM", "Thursday 11:00 AM - 9:00 PM", "Friday 11:00 AM - 9:00 PM", "Saturday 11:00 AM - 9:00 PM"],
     "popular_items": [
@@ -341,7 +341,7 @@
       "Pizza"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/cento.jpg",
     "menu": "https://www.centomadison.com/menus/",
     "schedule": ["Sunday 10:00 AM - 2:00 PM 4:00 PM - 9:00 PM", "Monday 4:00 PM - 10:00 PM", "Tuesday 4:00 PM - 10:00 PM", "Wednesday 4:00 PM - 10:00 PM", "Thursday 4:00 PM - 10:00 PM", "Friday 4:00 PM - 10:00 PM", "Saturday 10:00 AM - 2:00 PM4:00 PM - 10:00 PM"],
     "popular_items": [
@@ -359,7 +359,7 @@
       "Diner"
     ],
     "price": "$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/mickies-dairy-bar.jpg",
     "menu": "https://mickiesdairybar.com/",
     "schedule": ["Sunday 7:00 AM - 2:00 PM", "Monday Closed", "Tuesday Closed", "Wednesday 7:00 AM - 2:00 PM", "Thursday 7:00 AM - 2:00 PM", "Friday 6:00 AM - 2:00 PM", "Saturday 6:00 AM - 2:00 PM"],
     "popular_items": [
@@ -376,7 +376,7 @@
       "Bar"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/coopers-tavern.jpg",
     "menu": "https://www.thecooperstavern.com/menus/",
     "schedule": ["Sunday 9:00 AM - 11:00 PM", "Monday 11:00 AM - 11:00 PM", "Tuesday 11:00 AM - 11:00 PM", "Wednesday 11:00 AM - 11:00 PM", "Thursday 11:00 AM - 12:00 AM", "Friday 11:00 AM - 12:00 AM", "Saturday 9:00 AM - 12:00 AM"],
     "popular_items": [
@@ -393,7 +393,7 @@
       "Diner"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/monty-blue-plate-diner.jpg",
     "menu": "https://www.montysblueplatediner.com/menus/",
     "schedule": ["Sunday 7:30 AM - 9:00 PM", "Monday 7:30 AM - 9:00 PM", "Tuesday 7:30 AM - 9:00 PM", "Wednesday 7:30 AM - 9:00 PM", "Thursday 7:30 AM - 9:00 PM", "Friday 7:30 AM - 9:00 PM", "Saturday 7:30 AM - 9:00 PM"],
     "popular_items": [
@@ -410,7 +410,7 @@
       "Bar"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/tipsy-cow.jpg",
     "menu": "https://tipsycowmadison.com/food",
     "schedule": ["Sunday Closed", "Monday 11:00 AM - 12:00 AM", "Tuesday 11:00 AM - 2:00 AM", "Wednesday 11:00 AM - 2:00 AM", "Thursday 11:00 AM - 2:00 AM", "Friday 11:00 AM - 2:30 AM", " Saturday 11:00 AM - 2:30 AM"],
     "popular_items": ["Alligator Bites", "Local Lamb Burger"] 
@@ -425,7 +425,7 @@
       "Thai"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/lao-laan-xang.jpg",
     "menu": "https://www.laolaan-xang.com/menus",
     "schedule": ["Sunday Closed", "Monday 5:00 PM - 9:00 PM", "Tuesday 11:30 AM - 2:30 PM 5:00 PM - 9:00 PM", "Wednesday 11:30 AM - 2:30 PM5:00 PM - 9:00 PM", "Thursday 11:30 AM - 2:30 PM 5:00 PM - 9:00 PM", "Friday  11:30 AM - 2:30 PM 5:00 PM - 10:00 PM", "Saturday 12:00 PM - 3:00 PM 5:00 PM - 10:00 PM"],
     "popular_items": [
@@ -441,7 +441,7 @@
       "American"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/heritage-tavern.jpg",
     "menu": "https://heritagetavern.com/menus",
     "schedule": ["Sunday 9:00 AM - 2:00 PM", "Monday Closed", "Tuesday 4:00 PM - 9:00 PM", "Wednesday 4:00 PM - 9:00 PM", "Thursday 4:00 PM - 9:00 PM", "Friday 4:00 PM - 10:00 PM", "Saturday 9:00 AM - 2:00 PM 4:00 PM - 10:00 PM"],
     "popular_items": ["Bouillabaisse", "Cowboy Cut T-Bone For Two"]
@@ -456,7 +456,7 @@
       "American"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/l-etoile-restaurant.jpg",
     "menu": "https://www.letoile-restaurant.com/menus",
     "schedule": ["Sunday Closed", "Monday Closed", "Tuesday Closed", "Wednesday 5:00 PM - 8:15 PM", "Thursday 5:00 PM - 8:15 PM", "Friday 5:00 PM - 8:45 PM", "Saturday 5:00 PM - 8:45 PM"],
     "popular_items": ["Hamachi Sashimi", "Wild Hen of the Woods Mushroom"]
@@ -471,7 +471,7 @@
       "Bar"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/r-p-adlers-pub-grill.jpg",
     "menu": "https://www.rpadlers.com/menus/",
     "schedule": ["Sunday Closed", "Monday Closed", "Tuesday 11:00 AM - 11:00 PM", "Wednesday 11:00 AM - 11:00 PM", "Thursday 11:00 AM - 11:00 PM", "Friday 11:00 AM - 11:00 PM", "Saturday 11:00 AM - 11:00 PM"],
     "popular_items": [
@@ -488,7 +488,7 @@
       "Italian"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/nonnos.jpg",
     "menu": "https://www.nonnosristoranteitaliano.com/menus",
     "schedule": ["Sunday 11:00 AM - 9:00 PM", "Monday Closed", "Tuesday 11:00 AM - 9:00 PM", "Wednesday 11:00 AM - 9:00 PM", "Thursday 11:00 AM - 9:00 PM", "Friday 11:00 AM - 10:00 PM", "Saturday 11:00 AM - 10:00 PM"],
     "popular_items": ["Calamari Fritti", "Italiano"]
@@ -502,7 +502,7 @@
       "American"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/jet-room.jpg",
     "menu": "https://jetroomrestaurant.com/wp-content/uploads/2025/05/JET-ROOM-PAGE-1-2025-2.27.25.pdf",
     "schedule": ["Sunday 7:30 AM - 2:00 PM", "Monday 7:00 AM - 2:00 PM", "Tuesday 7:00 AM - 2:00 PM", "Wednesday 7:00 AM - 2:00 PM", "Thursday 7:00 AM - 2:00 PM", "Friday 7:00 AM - 2:00 PM", "Saturday 7:00 AM - 2:00 PM"],
     "popular_items": ["Crab Cake Benedict", "Wild Alaskan Salmon"]
@@ -517,7 +517,7 @@
       "Seafood"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/north-and-south-seafood.jpg",
     "menu": "https://eatnorthandsouth.com/madison-north-and-south-seafood-and-smokehouse-madison-food-menu",
     "schedule": ["Sunday 11:00 AM - 8:00 PM", "Monday Closed", "Tuesday 11:00 AM - 9:00 PM", "Wednesday 11:00 AM - 9:00 PM", "Thursday 11:00 AM - 9:00 PM", "Friday 11:00 AM - 9:30 PM", "Saturday 11:00 AM - 9:30 PM"],
     "popular_items": [
@@ -534,7 +534,7 @@
       "Seafood"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/rare-steakhouse.jpg",
     "menu": "https://rare-madison.com/madison-downtown-madison-rare-steakhouse-food-menu",
     "schedule": ["Sunday Closed", "Monday Closed", "Tuesday 4:00 PM - 9:00 PM", "Wednesday 4:00 PM - 9:00 PM", "Thursday 4:00 PM - 9:00 PM", "Friday 4:00 PM - 9:00 PM", "Saturday 4:00 PM - 9:00 PM"],
     "popular_items": [
@@ -551,7 +551,7 @@
       "Venezuelan"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/la-taguara.jpg",
     "menu": "https://lataguara-madison.com/madison-la-taguara-la-taguara-restaurants-food-menu",
     "schedule": ["Sunday 9:00 AM - 3:00 PM", "Monday 11:00 AM - 8:00 PM", "Tuesday 11:00 AM - 8:00 PM", "Wednesday 11:00 AM - 8:00 PM", "Thursday 11:00 AM - 8:00 PM", "Friday 11:00 AM - 9:00 PM", "Saturday 9:00 AM - 9:00 PM"],
     "popular_items": ["Cuban Sandwich", "Arepa"]
@@ -566,7 +566,7 @@
       "Steakhouse"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/delaney-s-steaks-and.jpg",
     "menu": "https://experiencedelaneys.com/menu/",
     "schedule": ["Sunday Closed", "Monday Closed", "Tuesday 4:00 PM - 9:00 PM", "Wednesday 4:00 PM - 9:00 PM", "Thursday 4:00 PM - 9:00 PM", "Friday 4:00 PM - 9:00 PM", "Saturday 4:00 PM - 9:00 PM"],
     "popular_items": [
@@ -585,7 +585,7 @@
       "Bar"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/bar-corallini.jpg",
     "menu": "https://barcorallini.com/menus/",
     "schedule": ["Sunday 11:00 AM - 9:00 PM", "Monday 4:00 PM - 9:00 PM", "Tuesday 4:00 PM - 9:00 PM", "Wednesday 4:00 PM - 9:00 PM", "Thursday 4:00 PM - 9:00 PM", "Friday 4:00 PM - 10:00 PM", "Saturday 11:00 AM - 10:00 PM"],
     "popular_items": [
@@ -601,7 +601,7 @@
       "American"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/original-pancake.jpg",
     "menu": "https://order.toasttab.com/online/ophmadison",
     "schedule": ["Sunday 7:00 AM - 1:00 PM", "Monday 7:00 AM - 1:00 PM", "Tuesday Closed", "Wednesday 7:00 AM - 1:00 PM", "Thursday 7:00 AM - 1:00 PM", "Friday 7:00 AM - 1:00 PM", "Saturday 7:00 AM - 1:00 PM"],
     "popular_items": [
@@ -618,7 +618,7 @@
       "Pizza"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/lombardinos.jpg",
     "menu": "https://lombardinos.com/food",
     "schedule": ["Sunday 4:30 PM - 8:30 PM", "Monday Closed", "Tuesday Closed", "Wednesday Closed", "Thursday 4:30 PM - 8:30 PM", "Friday 4:30 PM - 8:30 PM", "Saturday 4:30 PM - 8:30 PM"],
     "popular_items": [

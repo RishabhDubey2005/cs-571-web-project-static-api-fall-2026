@@ -98,7 +98,7 @@
       "Wine Bar"
     ],
     "price": "$$ - $$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/sardine.jpg",
     "menu": "http://sardinemadison.com/dinner",
     "schedule": [
       "Sunday: 9:00 AM - 2:00 PM, 4:30 PM - 9:00 PM",

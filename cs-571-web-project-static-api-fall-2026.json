@@ -625,5 +625,382 @@
       "Eggplant",
       "Pizza"
     ]
+  },
+  {
+    "restaurant_name": "Glass Nickel Pizza Co. Madison East",
+    "address": "2916 Atwood Ave., Madison, WI 53704",
+    "phone": "608-245-0880",
+    "about": "A Madison pizza original serving 27 years of unique, award winning pies with renowned salads, subs, homemade lasagna, pasta and more. Offering contact free delivery, carryout, and catering on Madison's east side. The Atwood neighborhood is where it all began! Dedicated to local ingredients, sustainable practices and community service. Join us for Glass Nickel Pizza. In Pizza We Trust®!",
+    "cuisine": [
+      "Italian",
+      "Pizza"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://www.glassnickelpizza.com/madison-east-menus/",
+    "schedule": ["Sunday 10:30 AM - 11:00 PM", "Monday 10:30 AM - 11:00 PM", "Tuesday 10:30 AM - 11:00 PM", "Wednesday 10:30 AM - 11:00 PM", "Thursday 10:30 AM - 11:00 PM", "Friday 10:30 AM - 12:00 AM", "Saturday 10:30 AM - 12:00 AM"],
+    "popular_items": [
+      "Mac Daddy",
+      "Calzone"
+    ]
+  },
+  {
+    "restaurant_name": "Johnny Delmonico's Steakhouse",
+    "address": "130 S Pinckney St, Madison, WI 53703",
+    "phone": "608-230-5800",
+    "about": "Johnny Delmonico’s is a classic downtown Madison restaurant known for consistently excellent wine, steaks and seafood; distinguished by extraordinary, warm service. Experience the comfort that comes with knowing all of the details are taken care of.",
+    "cuisine": [
+      "American",
+      "Steakhouse"
+    ],
+    "price": "$$$$",
+    "image": "",
+    "menu": "https://www.johnnydelmonicos.com/menus/",
+    "schedule": ["Sunday 4:00 PM - 6:00 PM 5:00 PM - 9:00 PM", "Monday Closed", "Tuesday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM", "Wednesday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM", "Thursday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM", "Friday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM", "Saturday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM"],
+    "popular_items": [
+      "King Crab Legs MP",
+      "20 oz Dry-Aged Bone-In Ribeye 82"
+    ]
+  },
+  {
+    "restaurant_name": "Erin's Snug Irish Pub",
+    "address": "4601 American Pkwy, Madison, WI 53718",
+    "phone": "608-242-7616",
+    "about": "Erin's Snug Irish Pub & Restaurant is among the best Irish Pubs in Wisconsin. Erin's Snug is a full service restaurant featuring both authentic Irish & traditional American fare including a wide variety of appetizers, shepherd's pie, corned beef, steaks, seafood, ribs, pasta, buffalo chicken wings & outstanding desserts made exclusively for Erin's Snug. All beef served is premium grade & the majority of menu offerings are made from scratch using our hand made batters and sauces. Erin's Snug boasts a unique exterior & interior design featuring separate rooms ideal for private parties, business meetings & business dinners. The Snug also has three fireplaces & rich appointments that make a warm inviting atmosphere. At Erin's Snug you will have a unique dining experience with great food, great service & great ambiance!",
+    "cuisine": [
+      "Irish",
+      "Bar"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://www.erinssnug.com/menus",
+    "schedule": ["Sunday 11:00 AM - 9:00 PM", "Monday 11:00 AM - 9:30 PM", "Tuesday 11:00 AM - 9:30 PM", "Wednesday 11:00 AM - 9:30 PM", "Thursday 11:00 AM - 9:30 PM", "Friday 11:00 AM - 10:00 PM", "Saturday 11:00 AM - 10:00 PM"],
+    "popular_items": [
+      "Irish Breakfast Sandwich",
+      "Pretzels w/ Cheese & Mustard"
+    ]
+  },
+  {
+    "restaurant_name": "Waypoint Public House",
+    "address": "320 W Broadway, Monona, Madison, WI 53716",
+    "phone": "608-222-0224",
+    "about": "The Waypoint sits on the water overlooking the beautiful Yahara Bay in Monona.  The pride of the Waypoint is the fantastic staff that puts on a great show for every customer every time.  We are here and happy to casually serve upscale beer, cocktails and pub food in a laid back manner.  Come as you are!!!  Rally!!!",
+    "cuisine": [
+      "American",
+      "Bar"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://waypointonthewater.com/lunch",
+    "schedule": ["Sunday 10:00 AM - 9:00 PM", "Monday 11:00 AM - 12:00 AM", "Tuesday 11:00 AM - 12:00 AM", "Wednesday 11:00 AM - 12:00 AM", "Thursday 11:00 AM - 12:00 AM", "Friday 11:00 AM - 2:00 AM", "Saturday 11:00 AM - 2:00 AM"],
+    "popular_items": [
+      "14 Hour Brisket Quesadilla",
+      "Buffalo Battered Cauliflower"
+    ]
+  },
+  {
+    "restaurant_name": "Swagat",
+    "address": "707 N High Point Rd, Madison, WI 53717-2237",
+    "phone": "608-836-9399",
+    "about": "Striving to bring the best Indian food to Madison. From traditional tandoori kababs to flavorful curries. We've got the authentic fares your used to and more unique and new dishes as well!",
+    "cuisine": [
+      "Indian",
+      "Vegetarian Friendly"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://static1.squarespace.com/static/62e3212e0a80db051a3554a5/t/6949da2c5399dc2345846b2e/1766447661010/Swagat+Menu_Madison+WI.pdf",
+    "schedule": ["Sunday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Monday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Tuesday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Wednesday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Thursday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Friday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", " Saturday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM"],
+    "popular_items": [
+      "CHICKEN TIKKA KADAHI",
+      "MUTTER PANEER"
+    ]
+  },
+  {
+    "restaurant_name": "Melting Pot",
+    "address": "6816 Odana Rd, Madison, WI 53719",
+    "phone": "608-833-5676",
+    "about": "Melting Pot isn't just a meal - it's an experience! Perfect for date nights, birthdays, and celebrations, Melting Pot blends fine dining with interactive fun that makes every occasion memorable. Our restaurant offers a warm, inviting escape where guests cook, dip, and share fondue together at the table. Savor our signature four-course fondue journey with award-winning cheese fondue, crisp salads, premium entrées (filet mignon, cold-water lobster tail, shrimp, teriyaki sirloin, chicken, vegan and vegetarian options), and unforgettable chocolate fondue. Private seating options, curated celebration experiences, and a full bar with craft cocktails and an extensive wine list help create an evening designed for connection and celebration.",
+    "cuisine": [
+      "American",
+      "Swiss"
+    ],
+    "price": "$$$$",
+    "image": "",
+    "menu": "https://www.meltingpot.com/madison-wi/restaurant-menu.aspx",
+    "schedule": ["Sunday 12:00 PM - 9:00 PM", "Monday 4:30 PM - 9:00 PM", "Tuesday 4:30 PM - 9:00 PM", "Wednesday 4:30 PM - 9:00 PM", "Thursday 4:30 PM - 9:00 PM", "Friday 4:30 PM - 10:00 PM", "Saturday 12:00 PM - 10:00 PM"],
+    "popular_items": [
+      "Fiesta",
+      "Wisconsin Cheddar"
+    ]
+  },
+  {
+    "restaurant_name": "The Journey Sushi and Seafood Buffet",
+    "address": "4325 Lien Rd, Madison, WI 53704",
+    "phone": "608-663-6686",
+    "about": "http://www.facebook.com/journeybuffet/info",
+    "cuisine": [
+      "Chinese",
+      "Japanese"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "http://www.facebook.com/journeybuffet/info",
+    "schedule": ["Sunday Closed", "Monday 10:00 AM - 7:00 PM", "Tuesday 10:00 AM - 7:00 PM", "Wednesday 10:00 AM - 7:00 PM", "Thursday 10:00 AM - 7:00 PM", "Friday 10:00 AM - 7:00 PM", "Saturday 10:00 AM - 7:00 PM"],
+    "popular_items": [
+      "Seafood Buffet",
+      "Salad Bar"
+    ]
+  },
+  {
+    "restaurant_name": "The Cheesecake Factory",
+    "address": "1 West Towne Mall, Madison, WI 53719",
+    "phone": "608-824-2370",
+    "about": "The Cheesecake Factory offers something for everyone featuring a wide variety of over 200 menu items prepared fresh to order each day, plus over 30 legendary varieties of the Finest Cheesecake.",
+    "cuisine": [
+      "American",
+      "Vegetarian Friendly"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://www.thecheesecakefactory.com/menu",
+    "schedule": ["Sunday 10:00 AM - 10:00 PM", "Monday 11:00 AM - 10:00 PM", "Tuesday 11:00 AM - 10:00 PM", "Wednesday 11:00 AM - 10:00 PM", "Thursday 11:00 AM - 10:00 PM", "Friday 11:00 AM - 11:00 PM", "Saturday 11:00 AM - 11:00 PM"],
+    "popular_items": [
+      "Double Smash Cheeseburger Bites",
+      "Oreo® Dream Extreme Cheesecake"
+    ]
+  },
+  {
+    "restaurant_name": "Fairchild Restaurant",
+    "address": "2611 Monroe St, Madison, WI 53711",
+    "phone": "608-819-6361",
+    "about": "Fairchild is a trio of Wisconsin-bred guys with a steadfast goal to offer the best hospitality experience. We share with you what we love of classic cuisine, with a focus on exceptional ingredients, technique and hospitality.",
+    "cuisine": [
+      "American"
+    ],
+    "price": "$$$$",
+    "image": "",
+    "menu": "https://www.fairchildrestaurant.com/menus",
+    "schedule": ["Sunday 4:00 PM - 9:00 PM", "Monday Closed", "Tuesday Closed", "Wednesday 4:00 PM - 9:00 PM", "Thursday 4:00 PM - 9:00 PM", "Friday 4:00 PM - 9:00 PM", "Saturday 4:00 PM - 9:00 PM"],
+    "popular_items": [
+      "Manti",
+      "Pappardelle"
+    ]
+  },
+  {
+    "restaurant_name": "The Green Owl Cafe",
+    "address": "1970 Atwood Ave, Madison, WI 53704",
+    "phone": "608-285-5290",
+    "about": "Since 2009, The Green Owl Cafe has aimed to provide Madison with the tastiest of heartwarming vegan comfort food, and as Madison’s longest-running completely vegetarian and vegan restaurant, we believe we have succeeded. While our emphasis is on take-out, we also have a cozy and casual ambiance with counter service and roughly 30 seats for dine in; including a full-service bar with local beers and spirits and a seasonal patio. Our goal at The Green Owl Cafe is to create dishes that bring all appetites and diets together for the same thing: a delicious meal. Our menu includes a variety of shareable and small plate appetizers, lunch and dinner items with an emphasis on weekly specials, and our famous rotating dessert menu made by our in-house savant of all things sweet Cara Mosley.",
+    "cuisine": [
+      "American",
+      "Cafe"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://www.greenowlcafe.com/madison-schenk-s-corners-green-owl-cafe-food-menu",
+    "schedule": ["Sunday 11:00 AM - 8:00 PM", "Monday Closed", "Tuesday 11:00 AM - 8:00 PM", "Wednesday 11:00 AM - 8:00 PM", "Thursday 11:00 AM - 8:00 PM", "Friday 11:00 AM - 8:00 PM", "Saturday 11:00 AM - 8:00 PM"],
+    "popular_items": [
+      "General Tso’s Tofu",
+      "TLT with Avocado"
+    ]
+  },
+  {
+    "restaurant_name": "The Statehouse",
+    "address": "1001 Wisconsin Pl The Edgewater, Madison, WI 53703",
+    "phone": "608-535-8230",
+    "about": "Join us at our signature restaurant, The Statehouse, or simply stop in to catch the sunset over Lake Mendota while enjoying a cocktail at the bar. Located at the corner of Langdon and Wisconsin, you’ll be comfortable in our inviting dining room and regaled by gorgeous views of the lake and surrounding area. Our beautiful restaurant serves regionally sourced, Modern Midwestern Cuisine. Augie's Tavern offers classic cocktails with new twists, an extensive wine list, and of course, the best Wisconsin craft beers.",
+    "cuisine": [
+      "American",
+      "Steakhouse"
+    ],
+    "price": "$$$$",
+    "image": "",
+    "menu": "https://statehousemadison.com/dine-in-menus/",
+    "schedule": ["Sunday 8:00 AM - 2:00 PM 5:00 PM - 10:00 PM", "Monday 5:00 PM - 10:00 PM", "Tuesday 5:00 PM - 10:00 PM", "Wednesday 5:00 PM - 10:00 PM", "Thursday 5:00 PM - 10:00 PM", "Friday 5:00 PM - 10:00 PM", "Saturday 8:00 AM - 2:00 PM 5:00 PM - 10:00 PM"],
+    "popular_items": [
+      "Steak Salad",
+      "Statehouse Beef Wellington"
+    ]
+  },
+  {
+    "restaurant_name": "Nitty Gritty",
+    "address": "223 N Frances St, Madison, WI 53703-4932",
+    "phone": "608-251-2521",
+    "about": "Nitty Gritty has been the best place to celebrate your birthday since 1968! We're birthday specialists - we've got the food, drinks, and fun that will make for a memorable birthday. Whether pre-arranged or walk-in, we'll make sure your special day is as good as it gets!",
+    "cuisine": [
+      "American",
+      "Bar"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://www.thegritty.com/menus/",
+    "schedule": ["Sunday 10:00 AM - 12:00 AM", "Monday 11:00 AM - 12:00 AM", "Tuesday 11:00 AM - 12:00 AM", "Wednesday 11:00 AM - 12:00 AM", "Thursday 11:00 AM - 12:00 AM", "Friday 11:00 AM - 12:00 AM", "Saturday 10:00 AM - 12:00 AM"],
+    "popular_items": [
+      "Crispy White Cheddar Cheese Curds",
+      "Homemade Buffalo Chicken Mac & Cheese"
+    ]
+  },
+  {
+    "restaurant_name": "Sweet Home Wisconsin",
+    "address": "910 Regent St, Madison, WI 53715",
+    "phone": "608-819-6622",
+    "about": "Try out our menu and you'll see why we describe ourselves as nostalgic Wisconsin comfort food with a Chicago twist.",
+    "cuisine": [
+      "American",
+      "Bar"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://theshow608.com/food-menu/",
+    "schedule": ["Sunday 12:00 PM - 9:00 PM", "Monday Closed", "Tuesday 11:00 AM - 9:00 PM", "Wednesday 11:00 AM - 9:00 PM", "Thursday 11:00 AM - 9:00 PM", "Friday 11:00 AM - 10:30 PM", "Saturday 12:00 PM - 10:30 PM"],
+    "popular_items": [
+      "bbq bacon burger",
+      "chess records chicken"
+    ]
+  },
+  {
+    "restaurant_name": "Taste of India",
+    "address": "2623 Monroe St Ste 150, Madison, WI 53711-1869",
+    "phone": "608-218-9200",
+    "about": "The Taste of India Royal Dinner Special for 2 is one easy way to sample our authentic north Indian food recipes at our Indian restaurant on Monroe St. in Madison, WI, which are available as vegetarian or non-vegetarian servings for two people. We also offer catering for all kind of parties like birthday and wedding celebrations. Our menu is extensive, featuring cuisine from the north of India.",
+    "cuisine": [
+      "Indian",
+      "Vegetarian Friendly"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://www.tasteofindiamadison.com/menu.php",
+    "schedule": ["Sunday 5:00 PM - 9:30 PM", "Monday Closed", "Tuesday 5:00 PM - 9:30 PM", "Wednesday 5:00 PM - 9:30 PM", "Thursday 5:00 PM - 9:30 PM", "Friday 5:00 PM - 9:30 PM", "Saturday 5:00 PM - 9:30 PM"],
+    "popular_items": [
+      "CHICKEN BIRYANI",
+      "MUTTER MUSHROOM"
+    ]
+  },
+  {
+    "restaurant_name": "Rajni Indian Cuisine",
+    "address": "429 Commerce Dr., Madison, WI 53719",
+    "phone": "608-821-3362",
+    "about": "About Rajni: We are an authentic Indian restaurant group in across the US, providing customers with an unforgettable dining experience using only the freshest and highest quality ingredients since 2011. Founded in Parsippany, NJ in 2011, we have locations in Parsippany (NJ), Atlanta (GA), Madison (WI) and Bensalem (PA) with Brookfield (WI) coming soon!",
+    "cuisine": [
+      "Indian"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://rajnimadison.com/#menu",
+    "schedule": ["Sunday 11:30 AM - 9:30 PM", "Monday 11:00 AM - 2:00 PM 4:30 PM - 9:30 PM", "Tuesday 11:00 AM - 2:00 PM 4:30 PM - 9:30 PM", "Wednesday 11:00 AM - 2:00 PM 4:30 PM - 9:30 PM", "Thursday 11:00 AM - 2:00 PM 4:30 PM - 9:30 PM", "Friday 11:00 AM - 2:00 PM 4:30 PM - 10:00 PM", "Saturday 11:30 AM - 10:00 PM"],
+    "popular_items": [
+      "Butter Chicken Masala",
+      "Idli Vadai Combo"
+    ]
+  },
+  {
+    "restaurant_name": "Jordan's Big 10 Pub",
+    "address": "1330 Regent St, Madison, WI 53715-1255",
+    "phone": "608-251-6375",
+    "about": "Located on Regent Street in Madison, Wisconsin, Jordan’s Big 10 Pub is a favorite among both Madison locals and University of Wisconsin’s students for it’s great drinks and delicious daily food specials, including the famous Friday Fish Fry, which includes Wisconsin favorites such as beer battered cod, lightly breaded bluegill and perch and grilled walleye, as well as Trevor’s Catch of the Week, a special that changes weekly, but is always delicious. Be sure you save some room for our house made desserts! To help you wash down all that great food, we have twenty rotating selections of beer both on tap and in bottles, as well as a seasonal drink menu of specialty cocktails and various non-alcoholic options. In addition to our regular bar area, Jordan’s Big 10 also has a great banquet space available to rent out for birthdays, retirement parties, anniversary parties, work holiday parties, or just as a space for friends to gather. Stop in or call and ask for available dates and a banquet menu. Whether you’re planning for a holiday or special occasion, or if you’re just looking for a great place to grab lunch, dinner, or a couple of drinks, Jordan’s Big 10 Pub has you covered. Stop on by today!",
+    "cuisine": [
+      "American",
+      "Bar"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://big10pub.com/wp-content/uploads/sites/43/2025/06/Jordans-Big-10-Pub-018-826479-Main-08.2024-PRINT.pdf",
+    "schedule": ["Sunday 6:30 AM - 6:00 PM", "Monday 6:30 AM - 6:00 PM", "Tuesday 6:30 AM - 6:00 PM", "Wednesday 6:30 AM - 6:00 PM", "Thursday 6:30 AM - 6:00 PM", "Friday 6:30 AM - 6:00 PM", "Saturday 6:30 AM - 6:00 PM"],
+    "popular_items": [
+      "Bucky Burger",
+      "Nashville Fried Chicken Sandwich"
+    ]
+  },
+  {
+    "restaurant_name": "Colectivo Coffee On The Square",
+    "address": "25 S Pinckney Street, Madison, WI 53703",
+    "phone": "608-255-0474",
+    "about": "Every cafe is an experience. We try to incorporate pre-existing architecture and history into every cafe-repurposing as much as we can. Yet, despite their individuality, all our cafes share a familiar and inviting ambience. Come unwind; enjoy some coffee and good eats.",
+    "cuisine": [
+      "Quick Bites",
+      "American"
+    ],
+    "price": "$",
+    "image": "",
+    "menu": "https://colectivo.com/pages/cafe-menus",
+    "schedule": ["Sunday 6:30 AM - 6:00 PM", "Monday 6:30 AM - 6:00 PM", "Tuesday 6:30 AM - 6:00 PM", "Wednesday 6:30 AM - 6:00 PM", "Thursday 6:30 AM - 6:00 PM", "Friday 6:30 AM - 6:00 PM", "Saturday 6:30 AM - 6:00 PM"],
+    "popular_items": [
+      "Almond Brittle Latte",
+      "Macchiato"
+    ]
+  },
+  {
+    "restaurant_name": "State Street Brats",
+    "address": "603 State St, Madison, WI 53703-1015",
+    "phone": "608-255-5544",
+    "about": "A Wisconsin Tradition Since 1989! We serve traditional pub food, with a tavern style of service. Order at the counter, we bring the food right to you!",
+    "cuisine": [
+      "American",
+      "Bar"
+    ],
+    "price": "$",
+    "image": "",
+    "menu": "https://statestreetbrats.com/menu/food-menu/",
+    "schedule": ["Sunday 11:00 AM - 2:00 AM", "Monday 11:00 AM - 2:00 AM", "Tuesday 11:00 AM - 2:00 AM", "Wednesday 11:00 AM - 2:00 AM", "Thursday 11:00 AM - 2:00 AM", "Friday 11:00 AM - 2:30 AM", "Saturday 11:00 AM - 2:30 AM"],
+    "popular_items": [
+      "Wisconsin Sampler Special",
+      "Snack Wrap"
+    ]
+  },
+  {
+    "restaurant_name": "Maharani Indian Restaurant",
+    "address": "380 W Washington Ave, Madison, WI 53703-2746",
+    "phone": "608-251-9999",
+    "about": "Our restaurant offers a warm and inviting atmosphere perfect for any occasion. Our chefs are dedicated to creating delicious food that highlight the finest local ingredients, blending flavors to create a memorable dining experience. From our carefully crafted menu to our exceptional service, every detail is designed with your satisfaction in mind. We invite you to join us and savor the taste of excellence. We are happy to offer online ordering and takeout for you as well.",
+    "cuisine": [
+      "Indian",
+      "Vegetarian Friendly"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://ordermaharani.com/menu",
+    "schedule": ["Sunday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Monday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Tuesday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Wednesday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Thursday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Friday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Saturday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM"],
+    "popular_items": [
+      "Chicken Curry",
+      "Malai Kofta"
+    ]
+  },
+  {
+    "restaurant_name": "Draper Brothers Chophouse",
+    "address": "101 N Hamilton, Madison, WI 53703",
+    "phone": "608-661-2458",
+    "about": "Step back in time to 1867 when the Draper Brothers founded their renowned meat house in the heart of Madison. Their passion for quality and taste quickly made them the region's go-to destination for the finest cuts of meat. Today, we honor their legacy with Draper Brothers Chophouse, a restaurant that blends the traditions of the Midwest with Italian flair.",
+    "cuisine": [
+      "Italian",
+      "American"
+    ],
+    "price": "$$$$",
+    "image": "",
+    "menu": "https://draperbrotherschophouse.com/madison-capitol-square-draper-brothers-chophouse-food-menu",
+    "schedule": ["Sunday Closed", "Monday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Tuesday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Wednesday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Thursday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Friday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Saturday 5:00 PM - 11:00 PM"],
+    "popular_items": [
+      "Waygu Pappardelle Bolognese",
+      "Chicken Marsala"
+    ]
+  },
+  {
+    "restaurant_name": "Luigi's Pizza",
+    "address": "515 S Midvale Blvd, Madison, WI 53711",
+    "phone": "608-661-7663",
+    "about": "Luigi's Pizza in Madison offers pizza creations prepared with scratch made, hand-stretched crusts, locally sourced fresh ingredients and Wisconsin cheese. Available for lunch, dinner, delivery and carryout, this eatery offers a range of appetizers and entrées alongside the pizzas, making it an ideal location for enjoying a meal with family and friends. Guests at Luigi's Pizza can start with an appetizer like oven-baked mozzarella sticks, dough knots and caprese or head straight for the meal. Sandwiches and salads are available for a quick lunch, along with oven-baked pastas that include lasagna, ravioli caponata, spaghetti pie and more. Luigi's Pizza choices include the bada bing, madtown hero, the goods and several others.",
+    "cuisine": [
+      "Italian",
+      "Pizza"
+    ],
+    "price": "$$-$$$",
+    "image": "",
+    "menu": "https://www.luigismadison.com/menus/",
+    "schedule": ["Sunday 3:30 PM - 9:00 PM", 
+"Monday 3:30 PM - 9:00 PM", "Tuesday 3:30 PM - 9:00 PM", "Wednesday 3:30 PM - 9:00 PM", "Thursday 3:30 PM - 9:00 PM", "Friday 11:00 AM - 9:00 PM", "Saturday 11:00 AM - 9:00 PM"],
+    "popular_items": [
+      "Fugetaboutit",
+      "Classic Spaghetti and Meatballs"
+    ]
   }
 ]

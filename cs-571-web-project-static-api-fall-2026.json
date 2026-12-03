@@ -636,7 +636,7 @@
       "Pizza"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/glass-nickel-pizza-co.jpg",
     "menu": "https://www.glassnickelpizza.com/madison-east-menus/",
     "schedule": ["Sunday 10:30 AM - 11:00 PM", "Monday 10:30 AM - 11:00 PM", "Tuesday 10:30 AM - 11:00 PM", "Wednesday 10:30 AM - 11:00 PM", "Thursday 10:30 AM - 11:00 PM", "Friday 10:30 AM - 12:00 AM", "Saturday 10:30 AM - 12:00 AM"],
     "popular_items": [
@@ -654,7 +654,7 @@
       "Steakhouse"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/johnny-delmonico-steakhouse.jpg",
     "menu": "https://www.johnnydelmonicos.com/menus/",
     "schedule": ["Sunday 4:00 PM - 6:00 PM 5:00 PM - 9:00 PM", "Monday Closed", "Tuesday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM", "Wednesday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM", "Thursday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM", "Friday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM", "Saturday 4:00 PM - 6:00 PM 5:00 PM - 10:00 PM"],
     "popular_items": [
@@ -672,7 +672,7 @@
       "Bar"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/erins-snug-irish-pub.jpg",
     "menu": "https://www.erinssnug.com/menus",
     "schedule": ["Sunday 11:00 AM - 9:00 PM", "Monday 11:00 AM - 9:30 PM", "Tuesday 11:00 AM - 9:30 PM", "Wednesday 11:00 AM - 9:30 PM", "Thursday 11:00 AM - 9:30 PM", "Friday 11:00 AM - 10:00 PM", "Saturday 11:00 AM - 10:00 PM"],
     "popular_items": [
@@ -690,7 +690,7 @@
       "Bar"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/waypoint-public-house.jpg",
     "menu": "https://waypointonthewater.com/lunch",
     "schedule": ["Sunday 10:00 AM - 9:00 PM", "Monday 11:00 AM - 12:00 AM", "Tuesday 11:00 AM - 12:00 AM", "Wednesday 11:00 AM - 12:00 AM", "Thursday 11:00 AM - 12:00 AM", "Friday 11:00 AM - 2:00 AM", "Saturday 11:00 AM - 2:00 AM"],
     "popular_items": [
@@ -708,7 +708,7 @@
       "Vegetarian Friendly"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/swagat.jpg",
     "menu": "https://static1.squarespace.com/static/62e3212e0a80db051a3554a5/t/6949da2c5399dc2345846b2e/1766447661010/Swagat+Menu_Madison+WI.pdf",
     "schedule": ["Sunday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Monday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Tuesday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Wednesday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Thursday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", "Friday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM", " Saturday 10:00 AM - 2:30 PM 4:00 PM - 9:00 PM"],
     "popular_items": [
@@ -726,7 +726,7 @@
       "Swiss"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/the-melting-pot.jpg",
     "menu": "https://www.meltingpot.com/madison-wi/restaurant-menu.aspx",
     "schedule": ["Sunday 12:00 PM - 9:00 PM", "Monday 4:30 PM - 9:00 PM", "Tuesday 4:30 PM - 9:00 PM", "Wednesday 4:30 PM - 9:00 PM", "Thursday 4:30 PM - 9:00 PM", "Friday 4:30 PM - 10:00 PM", "Saturday 12:00 PM - 10:00 PM"],
     "popular_items": [
@@ -744,7 +744,7 @@
       "Japanese"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/journey-sushi-seafood-buffet.jpg",
     "menu": "http://www.facebook.com/journeybuffet/info",
     "schedule": ["Sunday Closed", "Monday 10:00 AM - 7:00 PM", "Tuesday 10:00 AM - 7:00 PM", "Wednesday 10:00 AM - 7:00 PM", "Thursday 10:00 AM - 7:00 PM", "Friday 10:00 AM - 7:00 PM", "Saturday 10:00 AM - 7:00 PM"],
     "popular_items": [
@@ -762,7 +762,7 @@
       "Vegetarian Friendly"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/cheesecake-factory.jpg",
     "menu": "https://www.thecheesecakefactory.com/menu",
     "schedule": ["Sunday 10:00 AM - 10:00 PM", "Monday 11:00 AM - 10:00 PM", "Tuesday 11:00 AM - 10:00 PM", "Wednesday 11:00 AM - 10:00 PM", "Thursday 11:00 AM - 10:00 PM", "Friday 11:00 AM - 11:00 PM", "Saturday 11:00 AM - 11:00 PM"],
     "popular_items": [
@@ -779,7 +779,7 @@
       "American"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/fairchild-restaurant.jpg",
     "menu": "https://www.fairchildrestaurant.com/menus",
     "schedule": ["Sunday 4:00 PM - 9:00 PM", "Monday Closed", "Tuesday Closed", "Wednesday 4:00 PM - 9:00 PM", "Thursday 4:00 PM - 9:00 PM", "Friday 4:00 PM - 9:00 PM", "Saturday 4:00 PM - 9:00 PM"],
     "popular_items": [
@@ -797,7 +797,7 @@
       "Cafe"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/green-owl-cafe.jpg",
     "menu": "https://www.greenowlcafe.com/madison-schenk-s-corners-green-owl-cafe-food-menu",
     "schedule": ["Sunday 11:00 AM - 8:00 PM", "Monday Closed", "Tuesday 11:00 AM - 8:00 PM", "Wednesday 11:00 AM - 8:00 PM", "Thursday 11:00 AM - 8:00 PM", "Friday 11:00 AM - 8:00 PM", "Saturday 11:00 AM - 8:00 PM"],
     "popular_items": [
@@ -815,7 +815,7 @@
       "Steakhouse"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/the-statehouse.jpg",
     "menu": "https://statehousemadison.com/dine-in-menus/",
     "schedule": ["Sunday 8:00 AM - 2:00 PM 5:00 PM - 10:00 PM", "Monday 5:00 PM - 10:00 PM", "Tuesday 5:00 PM - 10:00 PM", "Wednesday 5:00 PM - 10:00 PM", "Thursday 5:00 PM - 10:00 PM", "Friday 5:00 PM - 10:00 PM", "Saturday 8:00 AM - 2:00 PM 5:00 PM - 10:00 PM"],
     "popular_items": [
@@ -833,7 +833,7 @@
       "Bar"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/nitty-gritty.jpg",
     "menu": "https://www.thegritty.com/menus/",
     "schedule": ["Sunday 10:00 AM - 12:00 AM", "Monday 11:00 AM - 12:00 AM", "Tuesday 11:00 AM - 12:00 AM", "Wednesday 11:00 AM - 12:00 AM", "Thursday 11:00 AM - 12:00 AM", "Friday 11:00 AM - 12:00 AM", "Saturday 10:00 AM - 12:00 AM"],
     "popular_items": [
@@ -851,7 +851,7 @@
       "Bar"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/sweet-home-wisconsin.jpg",
     "menu": "https://theshow608.com/food-menu/",
     "schedule": ["Sunday 12:00 PM - 9:00 PM", "Monday Closed", "Tuesday 11:00 AM - 9:00 PM", "Wednesday 11:00 AM - 9:00 PM", "Thursday 11:00 AM - 9:00 PM", "Friday 11:00 AM - 10:30 PM", "Saturday 12:00 PM - 10:30 PM"],
     "popular_items": [
@@ -869,7 +869,7 @@
       "Vegetarian Friendly"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/taste-of-india.jpg",
     "menu": "https://www.tasteofindiamadison.com/menu.php",
     "schedule": ["Sunday 5:00 PM - 9:30 PM", "Monday Closed", "Tuesday 5:00 PM - 9:30 PM", "Wednesday 5:00 PM - 9:30 PM", "Thursday 5:00 PM - 9:30 PM", "Friday 5:00 PM - 9:30 PM", "Saturday 5:00 PM - 9:30 PM"],
     "popular_items": [
@@ -886,7 +886,7 @@
       "Indian"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/rajni-indian-cuisine.jpg",
     "menu": "https://rajnimadison.com/#menu",
     "schedule": ["Sunday 11:30 AM - 9:30 PM", "Monday 11:00 AM - 2:00 PM 4:30 PM - 9:30 PM", "Tuesday 11:00 AM - 2:00 PM 4:30 PM - 9:30 PM", "Wednesday 11:00 AM - 2:00 PM 4:30 PM - 9:30 PM", "Thursday 11:00 AM - 2:00 PM 4:30 PM - 9:30 PM", "Friday 11:00 AM - 2:00 PM 4:30 PM - 10:00 PM", "Saturday 11:30 AM - 10:00 PM"],
     "popular_items": [
@@ -904,7 +904,7 @@
       "Bar"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/jordan-s-big-10-pub.jpg",
     "menu": "https://big10pub.com/wp-content/uploads/sites/43/2025/06/Jordans-Big-10-Pub-018-826479-Main-08.2024-PRINT.pdf",
     "schedule": ["Sunday 6:30 AM - 6:00 PM", "Monday 6:30 AM - 6:00 PM", "Tuesday 6:30 AM - 6:00 PM", "Wednesday 6:30 AM - 6:00 PM", "Thursday 6:30 AM - 6:00 PM", "Friday 6:30 AM - 6:00 PM", "Saturday 6:30 AM - 6:00 PM"],
     "popular_items": [
@@ -922,7 +922,7 @@
       "American"
     ],
     "price": "$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/colectivo-outside.jpg",
     "menu": "https://colectivo.com/pages/cafe-menus",
     "schedule": ["Sunday 6:30 AM - 6:00 PM", "Monday 6:30 AM - 6:00 PM", "Tuesday 6:30 AM - 6:00 PM", "Wednesday 6:30 AM - 6:00 PM", "Thursday 6:30 AM - 6:00 PM", "Friday 6:30 AM - 6:00 PM", "Saturday 6:30 AM - 6:00 PM"],
     "popular_items": [
@@ -940,7 +940,7 @@
       "Bar"
     ],
     "price": "$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/state-street-brats.jpg",
     "menu": "https://statestreetbrats.com/menu/food-menu/",
     "schedule": ["Sunday 11:00 AM - 2:00 AM", "Monday 11:00 AM - 2:00 AM", "Tuesday 11:00 AM - 2:00 AM", "Wednesday 11:00 AM - 2:00 AM", "Thursday 11:00 AM - 2:00 AM", "Friday 11:00 AM - 2:30 AM", "Saturday 11:00 AM - 2:30 AM"],
     "popular_items": [
@@ -958,7 +958,7 @@
       "Vegetarian Friendly"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/maharani-interior.jpg",
     "menu": "https://ordermaharani.com/menu",
     "schedule": ["Sunday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Monday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Tuesday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Wednesday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Thursday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Friday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM", "Saturday 11:30 AM - 3:00 PM 5:00 PM - 10:00 PM"],
     "popular_items": [
@@ -976,7 +976,7 @@
       "American"
     ],
     "price": "$$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/draper-brothers-chophouse.jpg",
     "menu": "https://draperbrotherschophouse.com/madison-capitol-square-draper-brothers-chophouse-food-menu",
     "schedule": ["Sunday Closed", "Monday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Tuesday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Wednesday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Thursday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Friday 3:30 PM - 11:00 PM 5:00 PM - 11:00 PM", "Saturday 5:00 PM - 11:00 PM"],
     "popular_items": [
@@ -994,7 +994,7 @@
       "Pizza"
     ],
     "price": "$$-$$$",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/RishabhDubey2005/cs-571-web-project-static-api-fall-2026/refs/heads/main/images/luigi-pizza.jpg",
     "menu": "https://www.luigismadison.com/menus/",
     "schedule": ["Sunday 3:30 PM - 9:00 PM", 
 "Monday 3:30 PM - 9:00 PM", "Tuesday 3:30 PM - 9:00 PM", "Wednesday 3:30 PM - 9:00 PM", "Thursday 3:30 PM - 9:00 PM", "Friday 11:00 AM - 9:00 PM", "Saturday 11:00 AM - 9:00 PM"],
